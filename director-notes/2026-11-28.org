@@ -1,0 +1,70 @@
+#+TITLE: Director's Note · 2026-11-28
+#+DATE: <2026-11-28 Sat>
+#+AUTHOR: Daniel Bryan Boice
+#+FILETAGS: :director:apf:public:journal:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+:PROPERTIES:
+:DATE: 2026-11-28
+:TIMEZONE: America/Los_Angeles
+:STATUS: Director record (redacted summary)
+:VISIBILITY: Public notes repository
+:END:
+- Local time (PT) :: 2026-11-28 21:45 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+Words of the day, a daily research review, and a footer credit for Next.js published on the public website.
+
+** Done today
+*** Morning brief and meeting
+Word of the day: parse (English, Merriam-Webster): to study something by looking closely at its parts, or to analyze it critically. French word: milieu (French Learner): the middle, an environment, a background or a social circle. The morning meeting covered the words of the day, the daily research review and quiet weekend work. Calendar, mail, accounts and deadlines: Private — see private log.
+
+**** Français / French
+Mot du jour en anglais : parse (Merriam-Webster) : étudier quelque chose en examinant de près ses parties, ou l'analyser de façon critique. Mot français : milieu (French Learner) : le centre, un environnement, une origine ou un cercle social. La réunion du matin a porté sur les mots du jour, la revue de recherche quotidienne et un travail tranquille de fin de semaine. Agenda, courrier, comptes et échéances : privé — voir le journal privé.
+
+*** French word study and Words table
+Words added to the Words table today (2): parse (English) and milieu (French). The public day page ties the day's research review to the idea of milieu: how a self is shaped by its surroundings.
+
+**** Français / French
+Mots ajoutés à la table Words aujourd'hui (2) : parse (anglais) et milieu (français). La page publique du jour relie la revue de recherche à l'idée de milieu : comment un soi est façonné par son environnement.
+
+*** Daily research review
+Three science and technology items were filed on the public day page: a nearly pristine early-universe galaxy seen with the James Webb Space Telescope; leatherback turtles nesting in new places in Ecuador; and a link between moderate calorie restriction and a lower level of an aging-related immune protein (C3).
+
+**** Français / French
+Trois sujets de sciences et technologies ont été publiés sur la page publique du jour : une galaxie presque primitive des débuts de l'univers observée avec le télescope spatial James Webb ; des tortues luths qui pondent dans de nouveaux lieux en Équateur ; et un lien entre une restriction calorique modérée et un taux plus bas d'une protéine immunitaire liée au vieillissement (C3).
+
+*** Website
+A Next.js credit line ("Built with Next.js by Vercel") was added to the public homepage footer (pull request #66 in apsoftwaredev/adaptive-philosophy). It merged to main and the Firebase Hosting deploy succeeded (commit e1d869f, run 46217156451). Blocked GitHub Actions workflows ran again earlier in the evening.
+
+**** Français / French
+Une mention Next.js (« Built with Next.js by Vercel ») a été ajoutée au pied de page de la page d'accueil publique (demande de fusion n° 66 dans apsoftwaredev/adaptive-philosophy). Elle a été fusionnée dans main et le déploiement sur Firebase Hosting a réussi (commit e1d869f, exécution 46217156451). Les flux de travail GitHub Actions bloqués ont repris plus tôt dans la soirée.
+
+*** Voice call, planning, access, research and funding work
+Private — see private log.
+
+**** Français / French
+Privé — voir le journal privé.
+
+** Evening summary (21:45 PT)
+- Log notes and Director's Notes today: Private — see private log (public copy of this note: this file).
+- Jira AP and GitHub activity: progress comments added to the tickets for the website footer and deploy work.
+- Banking, money, accounts, expenses and plans: Private — see private log.
+- Open items carried to tomorrow: Private — see private log.
+
+*** Français / French
+Notes du journal et notes du Directeur d'aujourd'hui : privé — voir le journal privé. Jira AP et GitHub : des commentaires d'avancement ont été ajoutés aux tickets du pied de page et du déploiement du site. Opérations bancaires, argent, comptes, dépenses et projets : privé — voir le journal privé. Éléments reportés à demain : privé — voir le journal privé.
+
+** Next
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot
+- Human review :: Pending
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
