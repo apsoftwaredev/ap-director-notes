@@ -1,0 +1,60 @@
+#+TITLE: Director's Note · 2026-11-29
+#+DATE: <2026-11-29 Sun>
+#+AUTHOR: Daniel Bryan Boice
+#+FILETAGS: :director:apf:public:journal:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+:PROPERTIES:
+:DATE: 2026-11-29
+:TIMEZONE: America/Los_Angeles
+:STATUS: Director record (redacted summary)
+:VISIBILITY: Public notes repository
+:END:
+- Local time (PT) :: 2026-11-29 21:30 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+Words of the day, day and week pages, and a decision that Adaptive Philosophy is a developer-led company open to independent developers.
+
+** Done today
+*** Morning brief and meeting
+Word of the day: extraneous (English, Merriam-Webster). French word: de toute façon (French Learner). Day and week pages for Nov 29 to Dec 5 were created. Calendar, mail, accounts and deadlines: Private — see private log.
+
+**** Français / French
+Mot du jour en anglais : extraneous (Merriam-Webster). Mot français : de toute façon (French Learner). Les pages du jour et de la semaine du 29 novembre au 5 décembre ont été créées. Agenda, courrier, comptes et échéances : privé — voir le journal privé.
+
+*** French word study and Words table
+Words added to the Words table today (2): extraneous (English) and de toute façon (French).
+
+**** Français / French
+Mots ajoutés à la table Words aujourd'hui (2) : extraneous (anglais) et de toute façon (français).
+
+*** Decision
+Adaptive Philosophy is a developer-led company. Working with independent developers is an open invitation, not a committed hiring program.
+
+**** Français / French
+Adaptive Philosophy est une entreprise dirigée par des développeurs. Collaborer avec des développeurs indépendants est une invitation ouverte, pas un programme d'embauche engagé.
+
+*** Voice call, cloud access, phone system, research, cleanup and standing rules
+Private — see private log.
+
+**** Français / French
+Privé — voir le journal privé.
+
+** Evening summary (21:30 PT)
+- Log notes and Director's Notes today: Private — see private log (public copy of this note: this file).
+- Banking, money, accounts, expenses and plans: Private — see private log.
+- Open items carried to tomorrow: Private — see private log.
+
+** Next
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot
+- Human review :: Pending
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
