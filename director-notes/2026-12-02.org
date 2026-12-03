@@ -1,0 +1,41 @@
+#+TITLE: Director's Note · 2026-12-02
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-02 Wed>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-02 21:20 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+Words studied, websites upgraded, research log extended. Everything sensitive: Private — see private log.
+
+** Done today
+- Words of the day: irrupt (English) and balle (French), added to the Words database.
+- adaptivephilosophy.com upgraded (Next.js 16.0.11, Node 24) and live; zoix.ai PR #71 merged and live.
+- Preview of a solid-black homepage background for adaptivephilosophy.com is up until Dec 9 for review.
+- Public-page cleanup: four links to personal X posts removed from three public pages; nothing was posted on X.
+- Research bot added Entry 2 to the Research Bot Log (longevity and brain health; research notes only, not medical advice).
+- Plans, errands, funding, messaging and other items: Private — see private log.
+*** Français / French
+- Mots du jour : irrupt (anglais) et balle (français), ajoutés à la table Words.
+- adaptivephilosophy.com mis à niveau et en ligne ; PR n° 71 de zoix.ai fusionnée ; aperçu du fond noir jusqu'au 9 décembre.
+- Quatre liens vers des publications personnelles retirés de trois pages publiques ; rien publié sur X.
+- Robot de recherche : entrée 2 ajoutée (longévité et santé du cerveau, notes de recherche).
+- Autres éléments : Private — see private log.
+
+** Next
+- Review of the website preview PRs; Private — see private log for the rest.
+*** Français / French
+- Révision des PR d'aperçu du site ; le reste : Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
