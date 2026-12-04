@@ -1,0 +1,38 @@
+#+TITLE: Director's Note · 2026-12-03
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-03 Thu>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-03 21:25 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+Words studied, zoix.ai and research site updated. Everything sensitive: Private — see private log.
+
+** Done today
+- Words of the day: maelstrom (English) and pas de souci (French), added to the Words database.
+- zoix.ai homepage update live (PR #74): Recent activity list restored, expense lines filtered out, foundation link added.
+- research.dan.credit version 1.3 deployed (181 pages), including the Consciousness Research Directory and its research threads.
+- dan.credit and dan.engineer landing pages built as previews only; not live.
+- Software development, errands, plans and other items: Private — see private log.
+*** Français / French
+- Mots du jour : maelstrom (anglais) et pas de souci (français), ajoutés à la table Words.
+- zoix.ai : PR n° 74 en ligne ; research.dan.credit version 1.3 déployée (181 pages) ; pages dan.credit et dan.engineer en aperçu seulement.
+- Autres éléments : Private — see private log.
+
+** Next
+- Finish and verify the research-site sync; the rest: Private — see private log.
+*** Français / French
+- Terminer et vérifier la synchronisation du site de recherche ; le reste : Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
