@@ -1,0 +1,38 @@
+#+TITLE: Director's Note · 2026-12-04
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-04 Fri>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-04 21:30 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+Words studied, zoix.ai updated. Everything sensitive: Private — see private log.
+
+** Done today
+- Words of the day: erstwhile (English) and chouette (French), added to the Words database.
+- zoix.ai: foundation operator line and verification link live; Pre-9/11 veterans advocacy link added; Dan Credit and Dan Engineer pages live.
+- A public thank-you for a community grant and the corrected $275 IRS Form 1023-EZ fee wording were published on zoix.ai, with two public Notion pages updated to match.
+- Cover image added to the Pre-9/11 Veterans Education Parity tracker.
+- Software development, phone system, errands, correspondence and other items: Private — see private log.
+*** Français / French
+- Mots du jour : erstwhile (anglais) et chouette (français), ajoutés à la table Words.
+- zoix.ai : ligne de l'opérateur et lien de vérification en ligne ; pages Dan Credit et Dan Engineer en ligne ; remerciement public pour une subvention communautaire et frais de 275 $ du formulaire 1023-EZ corrigés.
+- Autres éléments : Private — see private log.
+
+** Next
+- Sign-in setup for the dan sites; the rest: Private — see private log.
+*** Français / French
+- Configuration de la connexion pour les sites dan ; le reste : Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
