@@ -1,0 +1,40 @@
+#+TITLE: Director's Note · 2026-12-05
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-05 Sat>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-05 21:30 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+A quiet Saturday: morning meeting, word study, research entry. Everything sensitive: Private — see private log.
+
+** Done today
+- Morning meeting held; morning brief filed. Words of the day added to the Words database: permeable (English) and rassasié (French).
+- Apple finished review of the Zoix.ai iOS app overnight; it waits for the Director's release decision.
+- Research bot Entry 5 posted (biophysics-of-experience thread: evidence that would count for or against competing views, free sources only).
+- Scheduled site data refreshes ran on the public site repository (no new pages needed beyond the daily and weekly pages).
+- Messages, correspondence, appointments and other items: Private — see private log.
+*** Français / French
+- Réunion du matin tenue ; brief du matin déposé. Mots du jour ajoutés à la table Words : permeable (anglais) et rassasié (français).
+- Apple a terminé l'examen de l'application iOS Zoix.ai ; elle attend la décision de publication du Directeur.
+- Entrée 5 du robot de recherche publiée (fil sur la biophysique de l'expérience ; sources gratuites).
+- Actualisations planifiées des données du site public exécutées.
+- Messages, correspondance, rendez-vous et autres éléments : Private — see private log.
+
+** Next
+- Release decision for the Zoix.ai app; the rest: Private — see private log.
+*** Français / French
+- Décision de publication de l'application Zoix.ai ; le reste : Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
