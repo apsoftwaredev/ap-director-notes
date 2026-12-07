@@ -1,0 +1,42 @@
+#+TITLE: Director's Note · 2026-12-06
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-06 Sun>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-06 21:30 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+A quiet Sunday: morning meeting, word study, research entry. Everything sensitive: Private — see private log.
+
+** Done today
+- Morning meeting held; morning brief and day pages filed. Words of the day added to the Words database: aficionado (English) and fois (French).
+- Morning system check run; public sites up.
+- Research bot Entry 6 posted (health thread: diet trials and how much movement the brain needs; free sources only).
+- Idea bot ran a lean scan; nothing acted on.
+- Scheduled site data refresh ran on the public site repository and deployed.
+- Messages, correspondence, appointments and other items: Private — see private log.
+*** Français / French
+- Réunion du matin tenue ; brief et pages du jour déposés. Mots du jour ajoutés à la table Words : aficionado (anglais) et fois (français).
+- Vérification système du matin ; sites publics en ligne.
+- Entrée 6 du robot de recherche publiée (régime et mouvement ; sources gratuites).
+- Le robot d'idées a fait une analyse légère ; rien d'engagé.
+- Actualisation planifiée des données du site exécutée.
+- Messages, correspondance, rendez-vous et autres éléments : Private — see private log.
+
+** Next
+- Private — see private log.
+*** Français / French
+- Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
