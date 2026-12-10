@@ -1,0 +1,44 @@
+#+TITLE: Director's Note · 2026-12-09
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-09 Wed>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-09 21:20 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+A working Wednesday: morning meeting, word study, research entry. Everything sensitive: Private — see private log.
+
+** Done today
+- Morning meeting held; morning brief and day pages filed. Words added to the Words database: orotund (English) and on y va (French).
+- Morning system check run; public sites up.
+- Research bot Entry 9 posted (biophysics thread, attention and meditation; research notes, not medical advice).
+- Idea bot ran a scan; nothing acted on.
+- Scheduled site data refresh ran on the public site repository and deployed.
+- Two routine hiccups noted for follow-up (a Notion connection error on a hub table refresh, and an activity-list record save). No public impact.
+- Messages, correspondence, appointments, funding and other items: Private — see private log.
+*** Français / French
+- Réunion du matin tenue ; brief et pages du jour déposés. Mots ajoutés à la table Words : orotund (anglais) et on y va (français).
+- Vérification système du matin ; sites publics en ligne.
+- Entrée 9 du robot de recherche publiée (fil de biophysique, attention et méditation ; notes de recherche, pas un avis médical).
+- Le robot d'idées a fait une analyse ; rien d'engagé.
+- Actualisation planifiée des données du site exécutée et déployée.
+- Deux incidents de routine notés pour suivi (erreur de connexion Notion, enregistrement de la liste d'activité). Aucun impact public.
+- Messages, correspondance, rendez-vous, financement et autres éléments : Private — see private log.
+
+** Next
+- Private — see private log.
+*** Français / French
+- Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
