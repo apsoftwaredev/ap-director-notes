@@ -1,0 +1,38 @@
+#+TITLE: Director's Note · 2026-12-13
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-13 Sun>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-13 21:45 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+A Sunday with a morning meeting, word study, a research-log entry and a scheduled site refresh. Everything sensitive: Private — see private log.
+
+** Done today
+- Morning meeting held; morning brief, day pages and new week pages filed. Words added to the Words database: juncture (English) and laisse tomber (French).
+- Research bot added Entry 13 to the research log (perception thread). Research only, not medical advice.
+- Scheduled site data refresh ran on the public site repository and deployed; the Dec 13 public day page and the week page were added to the recent-articles list.
+- Software projects, paperwork, tickets, messages, correspondence, appointments, funding and other items: Private — see private log.
+*** Français / French
+- Réunion du matin tenue ; brief, pages du jour et nouvelles pages de semaine déposés. Mots ajoutés à la table Words : juncture (anglais) et laisse tomber (français).
+- Le robot de recherche a ajouté l'entrée 13 au journal de recherche (fil sur la perception). Recherche seulement, pas un avis médical.
+- Actualisation planifiée des données du site exécutée et déployée ; la page publique du jour et la page de la semaine ont été ajoutées à la liste des articles récents.
+- Projets logiciels, démarches, tickets, messages, correspondance, rendez-vous, financement et autres éléments : Private — see private log.
+
+** Next
+- Private — see private log.
+*** Français / French
+- Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
