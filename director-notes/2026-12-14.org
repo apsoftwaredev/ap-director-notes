@@ -1,0 +1,40 @@
+#+TITLE: Director's Note · 2026-12-14
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-14 Mon>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-14 21:45 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+A Monday with early-morning software and website work, a public research page, and a scheduled site refresh. No morning brief or new words were recorded for today. Everything sensitive: Private — see private log.
+
+** Done today
+- No morning brief page, word study or new Words-database entries were recorded for today.
+- A public research discussion page was started (consciousness thread, about 1:46 AM PT). Research only, not medical advice.
+- Website hosting deployments ran and succeeded several times in the early morning (about 3:58 to 6:36 AM PT).
+- Scheduled site data refresh ran on the public site repository (7:46 AM PT).
+- Software projects, apps, release work, help documentation, tickets, messages, correspondence, appointments, funding and other items: Private — see private log.
+*** Français / French
+- Aucune page de brief du matin, aucune étude de mots ni aucune nouvelle entrée dans la table Words n'a été consignée pour aujourd'hui.
+- Une page publique de discussion de recherche a été lancée (fil sur la conscience, vers 1 h 46, heure du Pacifique). Recherche seulement, pas un avis médical.
+- Des déploiements d'hébergement du site ont été exécutés et ont réussi plusieurs fois tôt le matin (d'environ 3 h 58 à 6 h 36, heure du Pacifique).
+- Actualisation planifiée des données du site exécutée sur le dépôt public du site (7 h 46, heure du Pacifique).
+- Projets logiciels, applications, travaux de mise en production, documentation d'aide, tickets, messages, correspondance, rendez-vous, financement et autres éléments : Private — see private log.
+
+** Next
+- Private — see private log.
+*** Français / French
+- Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
