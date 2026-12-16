@@ -1,0 +1,40 @@
+#+TITLE: Director's Note · 2026-12-15
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-15 Tue>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-15 21:20 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+A Tuesday with a morning meeting, word study, a research-log entry and a scheduled site refresh. Everything sensitive: Private — see private log.
+
+** Done today
+- Morning meeting held (started 8:26 AM PT); morning brief and public day page filed. English word of the day: quixotic. French word of the day: entendre.
+- Words added to the Words database: quixotic (English) and entendre (French).
+- Research bot added Entry 14 to the research log (longevity and health thread: skilled movement versus plain exercise). Research only, not medical advice.
+- Scheduled site data refresh ran on the public site repository and deployed.
+- Software projects, system checks, paperwork, tickets, messages, correspondence, donations, appointments, funding and other items: Private — see private log.
+*** Français / French
+- Réunion du matin tenue (commencée à 8 h 26, heure du Pacifique) ; brief du matin et page publique du jour déposés. Mot anglais du jour : quixotic. Mot français du jour : entendre.
+- Mots ajoutés à la table Words : quixotic (anglais) et entendre (français).
+- Le robot de recherche a ajouté l'entrée 14 au journal de recherche (fil longévité et santé : mouvement avec habileté contre exercice simple). Recherche seulement, pas un avis médical.
+- Actualisation planifiée des données du site exécutée sur le dépôt public du site et déployée.
+- Projets logiciels, vérifications système, démarches, tickets, messages, correspondance, dons, rendez-vous, financement et autres éléments : Private — see private log.
+
+** Next
+- Private — see private log.
+*** Français / French
+- Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
