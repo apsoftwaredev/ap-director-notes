@@ -1,0 +1,40 @@
+#+TITLE: Director's Note · 2026-12-16
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-16 Wed>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-16 21:35 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+A Wednesday with a morning meeting, word study, public research reviews and scheduled site refreshes. Everything sensitive: Private — see private log.
+
+** Done today
+- Morning meeting held (started 8:35 AM PT); morning brief and public day page filed. English word of the day: frisson. French word of the day: gamin.
+- Words added to the Words database: frisson (English) and gamin (French).
+- Public research review on the day page: consciousness, computation and biology; mental health care before self-report; event segmentation and loneliness.
+- Scheduled site data refreshes ran on the public site repository and deployed.
+- Software projects, domains, system checks, paperwork, tickets, correspondence, appointments, funding and other items: Private — see private log.
+*** Français / French
+- Réunion du matin tenue (commencée à 8 h 35, heure du Pacifique) ; brief du matin et page publique du jour déposés. Mot anglais du jour : frisson. Mot français du jour : gamin.
+- Mots ajoutés à la base Words : frisson (anglais) et gamin (français).
+- Revue de recherche publique sur la page du jour : conscience, calcul et biologie ; soins de santé mentale avant l'auto-déclaration ; segmentation des événements et solitude.
+- Actualisations planifiées des données du site exécutées sur le dépôt public du site et déployées.
+- Projets logiciels, domaines, vérifications système, démarches, tickets, correspondance, rendez-vous, financement et autres éléments : Private — see private log.
+
+** Next
+- Private — see private log.
+*** Français / French
+- Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
