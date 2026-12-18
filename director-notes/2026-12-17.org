@@ -1,0 +1,42 @@
+#+TITLE: Director's Note · 2026-12-17
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-17 Thu>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-17 21:30 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+A Thursday with a morning meeting, French word study, public research reviews and scheduled site refreshes. Everything sensitive: Private — see private log.
+
+** Done today
+- Morning meeting held (started 8:34 AM PT); morning brief and public day page filed. English word of the day: telegenic. French expression of the day: en avoir marre.
+- Words added to the Words database: telegenic (English) and en avoir marre (French).
+- Early-morning French study: lookups and etymologies for several French words.
+- Public research review on the day page: perspectival consciousness without self-awareness; a quantum-phenomenological account of selfhood; a locus coeruleus signature of brain-state transitions.
+- Scheduled site data refreshes ran and found no changes.
+- Software projects, domains, system checks, paperwork, tickets, correspondence, appointments, funding and other items: Private — see private log.
+*** Français / French
+- Réunion du matin tenue (commencée à 8 h 34, heure du Pacifique) ; brief du matin et page publique du jour déposés. Mot anglais du jour : telegenic. Expression française du jour : en avoir marre.
+- Mots ajoutés à la base Words : telegenic (anglais) et en avoir marre (français).
+- Étude du français tôt le matin : recherches et étymologies pour plusieurs mots français.
+- Revue de recherche publique sur la page du jour : conscience en perspective sans conscience de soi ; conception quantique-phénoménologique du soi ; signature du locus coeruleus lors des transitions d'état cérébral.
+- Actualisations planifiées des données du site exécutées, sans changement.
+- Projets logiciels, domaines, vérifications système, démarches, tickets, correspondance, rendez-vous, financement et autres éléments : Private — see private log.
+
+** Next
+- Private — see private log.
+*** Français / French
+- Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
