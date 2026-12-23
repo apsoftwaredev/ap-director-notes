@@ -1,0 +1,38 @@
+#+TITLE: Director's Note · 2026-12-22
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-22 Tue>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-22 21:21 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+A quiet Tuesday: the daily log page was created in the morning, and no morning brief was found. Everything sensitive: Private — see private log.
+
+** Done today
+- Daily log page for today created in the morning.
+- Morning brief: no morning brief or day page for today was found.
+- Word study: no French word study recorded; no words added to the Words table today.
+- Other items, routine results, correspondence and open items: Private — see private log.
+*** Français / French
+- Page de journal du jour créée le matin.
+- Brief du matin : aucun brief du matin ni page du jour trouvé pour aujourd'hui.
+- Étude des mots : aucune étude du français consignée ; aucun mot ajouté à la table Words aujourd'hui.
+- Autres éléments, résultats des routines, correspondance et points ouverts : Private — see private log.
+
+** Next
+- Private — see private log.
+*** Français / French
+- Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
