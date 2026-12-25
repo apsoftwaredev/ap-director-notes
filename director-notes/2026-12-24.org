@@ -1,0 +1,53 @@
+#+TITLE: Director's Note · 2026-12-24
+#+AUTHOR: Daniel Bryan Boice, Director — Adaptive Philosophy Foundation
+#+DATE: <2026-12-24 Thu>
+#+FILETAGS: :director:apf:public:
+#+STARTUP: showall
+#+OPTIONS: toc:nil num:nil
+
+* Stamp
+- Local time (PT) :: 2026-12-24 21:16 PT
+- Place :: Olympia, Washington, USA
+- Label :: Human-directed, AI-assisted
+
+* Summary
+** Headline
+The morning meeting ran on Christmas Eve and the words of the day were advent and réveillon; the public day page for Thursday, Dec 24, 2026 was filed. Everything sensitive: Private — see private log.
+*** Français / French
+:PROPERTIES:
+:VISIBILITY: folded
+:END:
+La réunion du matin s'est tenue la veille de Noël et les mots du jour étaient advent et réveillon ; la page publique du jour du jeudi 24 décembre 2026 a été déposée. Tout élément sensible : Private — see private log.
+
+** Done today
+- Daily log page for today created in the morning.
+- Morning brief: the morning meeting ran; brief and day pages filed.
+- Words of the day: advent (English) and réveillon (French, the Christmas Eve or New Year's Eve late-night meal); both added to the Words table.
+- Word study: no separate French word study session recorded.
+- Pages: public day page for Thursday, Dec 24, 2026, with a daily research review.
+- Other items, private drafts, routine results, correspondence and open items: Private — see private log.
+*** Français / French
+:PROPERTIES:
+:VISIBILITY: folded
+:END:
+- Page de journal du jour créée le matin.
+- Brief du matin : la réunion du matin s'est tenue ; brief et pages du jour déposés.
+- Mots du jour : advent (anglais) et réveillon (français, repas de fin de soirée la veille de Noël ou du Nouvel An) ; tous deux ajoutés à la table Words.
+- Étude des mots : aucune séance d'étude du français distincte consignée.
+- Pages : page publique du jour du jeudi 24 décembre 2026, avec une revue de recherche quotidienne.
+- Autres éléments, brouillons privés, résultats des routines, correspondance et points ouverts : Private — see private log.
+
+** Next
+- Private — see private log.
+*** Français / French
+:PROPERTIES:
+:VISIBILITY: folded
+:END:
+- Private — see private log.
+
+* Provenance
+- Originated by :: Director Daniel Bryan Boice
+- Written with :: Grok Bot (Cadmus)
+- Human review :: Director (required before publishing here)
+
+— Daniel Bryan Boice, Director · DanBoice@adaptivephilosophy.foundation
